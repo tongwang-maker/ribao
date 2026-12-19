@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-19T08:49:08.691Z",
+  "timezone": "Asia/Shanghai",
+  "date": "2026-12-18",
+  "filter": {
+    "issueWeekday": "周五",
+    "minTag": 1,
+    "maxTag": 25,
+    "count": 1
+  },
+  "source": {
+    "provider": "dongqiudi",
+    "scheduleEndpoint": "https://api.dongqiudi.com/data/tab/new/lottery",
+    "situationEndpoint": "https://api.dongqiudi.com/mobile/match/situation/{matchId}"
+  },
+  "matches": [
+    {
+      "cmpType": "soccer",
+      "tag": "周五008",
+      "tagSeq": 8,
+      "tagCode": "008",
+      "matchId": "54672365",
+      "competition": "美职联",
+      "round": "决赛",
+      "kickoff": "2026-12-19 02:15:00",
+      "finishedAt": "2026-12-19 04:17:46",
+      "date": "2026-12-19",
+      "status": "Played",
+      "homeTeam": {
+        "id": "50010629",
+        "name": "温哥华白浪",
+        "logo": "https://sd.qunliao.info/fastdfs3/M00/B5/8E/ChOxM1xC24SAf4sbAAAS8h6wRjE186.png",
+        "rank": 1
+      },
+      "awayTeam": {
+        "id": "50002006",
+        "name": "新英格兰革命",
+        "logo": "https://sd.qunliao.info/fastdfs8/M00/C0/F1/rBXRn2mj24OANDNRAABoz-KcpwI720.png",
+        "rank": 3
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "halfHome": 0,
+        "halfAway": 0,
+        "penaltyHome": null,
+        "penaltyAway": null,
+        "extraHome": null,
+        "extraAway": null
+      },
+      "surfaceStats": {
+        "cornersHome": 10,
+        "cornersAway": 3,
+        "yellowHome": 1,
+        "yellowAway": 1,
+        "redHome": null,
+        "redAway": null
+      },
+      "expectationSignals": {
+        "oddsHome": "",
+        "oddsDraw": "",
+        "oddsAway": "",
+        "handicapText": "",
+        "goalsText": "",
+        "tipsNum": 12
+      },
+      "raw": {
+        "scoreInfo": "",
+        "oddTip": "半(0:0) 角(10:3)",
+        "liveUrl": "https://m.dongqiudi.com/matchDetail/54672365/live"
+      },
+      "detail": {
+        "matchId": "54672365",
+        "competition": "美职联",
+        "venue": "温哥华BC Place体育场·加拿大",
+        "weather": "多云",
+        "temperature": "11°C",
+        "attendance": null,
+        "ranks": {
+          "home": 1,
+          "away": 3
+        },
+        "marketValue": {
+          "home": 61200000,
+          "away": 50175000
+        },
+        "stats": {
+          "控球率": {
+            "home": 45,
+            "away": 55
+          },
+          "角球": {
+            "home": 10,
+            "away": 3
+          },
+          "射门": {
+            "home": 22,
+            "away": 5
+          },
+          "射正": {
+            "home": 10,
+            "away": 3
+          },
+          "射偏": {
+            "home": 6,
+            "away": 2
+          },
+          "被封堵": {
+            "home": 6,
+            "away": 0
+          },
+          "进攻": {
+            "home": 113,
+            "away": 92
+          },
+          "危险进攻": {
+            "home": 45,
+            "away": 35
+          },
+          "任意球": {
+            "home": 5,
+            "away": 14
+          },
+          "犯规": {
+            "home": 14,
+            "away": 5
+          },
+          "黄牌": {
+            "home": 1,
+            "away": 1
+          },
+          "红牌": {
+            "home": 0,
+            "away": 0
+          },
+          "预期进球(xG)": {
+            "home": 2,
+            "away": 0.31
+          },
+          "传球": {
+            "home": 434,
+            "away": 539
+          },
+          "传球成功率": {
+            "home": 85,
+            "away": 86
+          },
+          "绝佳机会": {
+            "home": 2,
+            "away": 1
+          },
+          "错失绝佳机会": {
+            "home": 1,
+            "away": 1
+          },
+          "禁区内射门": {
+            "home": 15,
+            "away": 1
+          },
+          "禁区外射门": {
+            "home": 7,
+            "away": 4
+          },
+          "门将扑救": {
+            "home": 3,
+            "away": 9
+          },
+          "关键扑救": {
+            "home": 0,
+            "away": 2
+          },
+          "长传": {
+            "home": 41,
+            "away": 48
+          },
+          "长传成功率": {
+            "home": 51,
+            "away": 31
+          },
+          "传中": {
+            "home": 20,
+            "away": 8
+          },
+          "传中成功率": {
+            "home": 30,
+            "away": 0
+          },
+          "过人": {
+            "home": 11,
+            "away": 22
+          },
+          "过人成功率": {
+            "home": 36,
+            "away": 32
+          },
+          "抢断": {
+            "home": 22,
+            "away": 14
+          },
+          "拦截": {
+            "home": 11,
+            "away": 12
+          },
+          "解围": {
+            "home": 15,
+            "away": 22
+          }
+        },
+        "timeline": [
+          {
+            "minute": 41,
+            "home": [
+              {
+                "player": "拉博尔达",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "奥坎波",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "away": [],
+            "candidates": []
+          },
+          {
+            "minute": 46,
+            "home": [
+              {
+                "player": "萨比",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "高尔德",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "away": [],
+            "candidates": []
+          },
+          {
+            "minute": 60,
+            "home": [
+              {
+                "player": "库瓦斯",
+                "icon": "ChOxM1xGg02AL8TeAAAE1p6R8m4139.png",
+                "family": "ChOxM1xGg02A"
+              }
+            ],
+            "away": [],
+            "candidates": [
+              {
+                "side": "home",
+                "minute": 60,
+                "players": [
+                  "库瓦斯"
+                ]
+              }
+            ]
+          },
+          {
+            "minute": 62,
+            "home": [
+              {
+                "player": "拉博尔达",
+                "icon": "rBUC6GcM116AdCl0AAALvuQV48E236.png",
+                "family": "rBUC6GcM116A"
+              },
+              {
+                "player": "萨比",
+                "icon": "ChMf8FxtCcuAJuluAAAIPutkzyw449.png",
+                "family": "ChMf8FxtCcuA"
+              }
+            ],
+            "away": [],
+            "candidates": [
+              {
+                "side": "home",
+                "minute": 62,
+                "players": [
+                  "拉博尔达",
+                  "萨比"
+                ]
+              }
+            ]
+          },
+          {
+            "minute": 70,
+            "home": [],
+            "away": [
+              {
+                "player": "高兹道格",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "马马杜-福法纳",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "candidates": []
+          },
+          {
+            "minute": 71,
+            "home": [],
+            "away": [
+              {
+                "player": "雷恩斯",
+                "icon": "ChOxM1xGg02AL8TeAAAE1p6R8m4139.png",
+                "family": "ChOxM1xGg02A"
+              }
+            ],
+            "candidates": [
+              {
+                "side": "away",
+                "minute": 71,
+                "players": [
+                  "雷恩斯"
+                ]
+              }
+            ]
+          },
+          {
+            "minute": 78,
+            "home": [
+              {
+                "player": "萨巴利",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "布鲁诺-凯塞多",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "away": [],
+            "candidates": []
+          },
+          {
+            "minute": 88,
+            "home": [
+              {
+                "player": "巴德瓦尔",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "布赖恩-怀特",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "away": [
+              {
+                "player": "卢卡-兰戈尼",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "哈桑-优素福",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "candidates": []
+          },
+          {
+            "minute": 90,
+            "home": [],
+            "away": [
+              {
+                "player": "法贡德斯",
+                "icon": "rBUBsmcM2P2ARq6KAAAKs2dynu4257.png",
+                "family": "rBUBsmcM2P2A"
+              },
+              {
+                "player": "威尔-桑兹",
+                "icon": "rBUBsmcM2ROAah4qAAAK1pvVCc4786.png",
+                "family": "rBUBsmcM2ROA"
+              }
+            ],
+            "candidates": []
+          }
+        ]
+      },
+      "enrichment": {},
+      "expectation": {
+        "level": "neutral",
+        "favoriteSide": "neutral",
+        "summary": "赛前外界倾向并不算单边，结果更多取决于临场执行。",
+        "source": "heuristic",
+        "reasons": []
+      },
+      "image": {
+        "status": "pending",
+        "url": "",
+        "alt": "温哥华白浪 vs 新英格兰革命 官方社媒过程图待补充",
+        "source": "pending-webhook",
+        "postUrl": "",
+        "caption": "等待 webhook 注入官方社媒比赛过程图。"
+      },
+      "article": {
+        "title": "008：温哥华白浪1-0新英格兰革命：温哥华白浪先手到位后稳住局面",
+        "recap": "双方上半场互相试探，胜负在后程才被拉开，温哥华白浪最终以1-0拿下结果。从数据看，新英格兰革命控球55%、射门5比22、射正3比10、绝佳机会1比2，场面并不算完全被压制。",
+        "review": "赛前外界倾向并不算单边，结果更多取决于临场执行。温哥华白浪一旦拿到先手，比赛管理能力就比较稳定，防线没有给新英格兰革命连续冲击同一区域的空间。",
+        "format": [
+          "标题",
+          "回顾赛果",
+          "配图",
+          "复盘"
+        ],
+        "styleProfile": "jingcai_result_rag_v1"
+      }
+    }
+  ]
+}
